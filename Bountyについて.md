@@ -11,4 +11,5 @@
   * status案件ばかり
 * https://bounty0x.io/
 * https://www.bountysource.com/
+* https://gitcoin.co/
 * https://hackerone.com/directory?query=ibb%3Ayes&sort=published_at%3Adescending&page=1
