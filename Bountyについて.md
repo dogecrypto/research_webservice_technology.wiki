@@ -5,6 +5,8 @@
 ## link
 
 * https://bounties.network/
+  * https://github.com/Bounties-Network/StandardBounties
+  * https://medium.com/bounties-network
 * https://openbounty.status.im
 * https://bounty0x.io/
 * https://www.bountysource.com/
