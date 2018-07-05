@@ -8,6 +8,7 @@
   * https://github.com/Bounties-Network/StandardBounties
   * https://medium.com/bounties-network
 * https://openbounty.status.im
+  * status案件ばかり
 * https://bounty0x.io/
 * https://www.bountysource.com/
 * https://hackerone.com/directory?query=ibb%3Ayes&sort=published_at%3Adescending&page=1
