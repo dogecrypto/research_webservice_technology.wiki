@@ -4,6 +4,9 @@
 
 * Chat Kitみたいなのでもいいかな？
 
+## 記事
+
+* https://pusher.com/tutorials/chat-app-react-native-gifted-chat
 ## link
 
 * https://github.com/FaridSafi/react-native-gifted-chat
