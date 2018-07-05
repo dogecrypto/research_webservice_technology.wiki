@@ -10,6 +10,8 @@
   * わりと良さげ、導入してみるか
   * まだバグってるな、Firebug使うか？ 
 
+* https://blog.callstack.io/simple-chat-app-with-react-native-part-ii-e3d8fd9c6cd4
+
 ## link
 
 * https://github.com/FaridSafi/react-native-gifted-chat
