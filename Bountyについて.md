@@ -4,11 +4,18 @@
 
 * crypto bounties?
 
+## 記事
+
+* https://github.com/djadmin/awesome-bug-bounty
+
+* https://medium.com/bugbountyhunting/bug-bounty-toolkit-aa36f4365f3f
+
 ## link
 
 * https://bounties.network/
   * https://github.com/Bounties-Network/StandardBounties
   * https://medium.com/bounties-network
+* https://hackerone.com/hacktivity?sort_type=popular&filter=type%3Aall&page=1&range=forever
 * https://openbounty.status.im
   * status案件ばかり
 * https://bounty0x.io/
