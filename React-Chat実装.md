@@ -8,3 +8,4 @@
 
 * https://github.com/FaridSafi/react-native-gifted-chat
 * https://github.com/jevakallio/react-native-chat-tutorial
+* https://pusher.com/chatkit
