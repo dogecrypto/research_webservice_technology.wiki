@@ -2,6 +2,7 @@
 
 最近仮想通貨界隈で流行しだしている。
 
+* crypto bounties?
 
 ## link
 
