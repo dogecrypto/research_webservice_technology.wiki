@@ -14,6 +14,7 @@
 
 * https://blog.expo.io/how-to-build-a-chat-app-with-react-native-3ef8604ebb3c?gi=77da8c975421
   * ココらへん参考にすればいい感じ
+  * https://snack.expo.io/@bacon/firebase-basic-chat
 
 ## link
 
