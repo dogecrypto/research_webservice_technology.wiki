@@ -8,7 +8,8 @@
 
 * https://pusher.com/tutorials/chat-app-react-native-gifted-chat
   * わりと良さげ、導入してみるか
- 
+  * まだバグってるな、Firebug使うか？ 
+
 ## link
 
 * https://github.com/FaridSafi/react-native-gifted-chat
