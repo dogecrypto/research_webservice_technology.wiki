@@ -2,7 +2,7 @@
 
 最近仮想通貨界隈で流行しだしている。
 
-bountysourceとgitcoinが人気？
+bountysourceが人気？
 
 ## link
 
