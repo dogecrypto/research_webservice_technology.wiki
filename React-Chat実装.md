@@ -35,6 +35,7 @@
 * https://github.com/facebook/react-native/issues/18403
 * https://github.com/facebook/react-native/issues/12599
   * react nativeのバグっぽいね
+* https://github.com/facebook/react-native/pull/18456#issuecomment-392472616
 
 ## link
 
