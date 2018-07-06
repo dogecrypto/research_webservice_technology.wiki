@@ -2,8 +2,9 @@
 
 * チャット実装調査
 * GiftedChatがいいか
+  * GiftedChatは日本語対応に問題がある
 * Chat Kitみたいなのでもいいかな？
-  * 
+
 ## 記事
 
 * https://pusher.com/tutorials/chat-app-react-native-gifted-chat
@@ -15,6 +16,14 @@
 * https://blog.expo.io/how-to-build-a-chat-app-with-react-native-3ef8604ebb3c?gi=77da8c975421
   * ココらへん参考にすればいい感じ
   * https://snack.expo.io/@bacon/firebase-basic-chat
+
+## GiftedChat
+
+* Send componentでのalwaysShowSend対応
+  * developにはあるがまだ対応していない
+
+* asia keyboardへの対応不足
+  * 補完されない致命的なバグあり
 
 ## link
 
