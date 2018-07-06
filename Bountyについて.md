@@ -24,3 +24,5 @@
 * https://gitcoin.co/
   * https://gitcoin.co/explorer
 * https://hackerone.com/directory?query=ibb%3Ayes&sort=published_at%3Adescending&page=1
+
+* https://www.bancor.network/discover/bounties
