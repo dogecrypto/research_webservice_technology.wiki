@@ -32,6 +32,9 @@
 * 調整例
   * https://gist.github.com/dogecrypto/2353acc2a5bc08b18f9db0ec4ffa6836
 
+* https://github.com/facebook/react-native/issues/18403
+* https://github.com/facebook/react-native/issues/12599
+  * react nativeのバグっぽいね
 
 ## link
 
