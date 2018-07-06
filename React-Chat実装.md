@@ -25,6 +25,7 @@
 * asia keyboardへの対応不足
   * 補完されない致命的なバグあり
   * GiftedChatのonInputTextChanged魔改造する必要あり
+  * 面倒だな
 
 ## link
 
