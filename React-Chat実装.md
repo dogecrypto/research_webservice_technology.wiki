@@ -27,6 +27,11 @@
   * GiftedChatのonInputTextChanged魔改造する必要あり
   * 面倒だな
 
+
+* 調整例
+  * https://gist.github.com/dogecrypto/2353acc2a5bc08b18f9db0ec4ffa6836
+
+
 ## link
 
 * https://github.com/FaridSafi/react-native-gifted-chat
