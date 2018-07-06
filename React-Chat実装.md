@@ -17,6 +17,9 @@
   * ココらへん参考にすればいい感じ
   * https://snack.expo.io/@bacon/firebase-basic-chat
 
+* Back to react-native@0.53 fix this, looking forward the official release.
+* 0.53に戻すのもありかな。。。
+
 ## GiftedChat
 
 * Send componentでのalwaysShowSend対応
