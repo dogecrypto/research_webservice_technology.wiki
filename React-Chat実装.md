@@ -27,7 +27,7 @@
   * GiftedChatのonInputTextChanged魔改造する必要あり
   * 面倒だな
 
-* InputToolbarの問題かもしれん
+* InputToolbar、Composerあたりの問題かもしれん
 
 * 調整例
   * https://gist.github.com/dogecrypto/2353acc2a5bc08b18f9db0ec4ffa6836
