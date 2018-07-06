@@ -28,13 +28,16 @@ react-native init --version="0.53.0" MyNewApp
 
 * Send componentでのalwaysShowSend対応
   * developにはあるがまだ対応していない
+  * 0.53で開発推奨、補完バグあり
 
 * asia keyboardへの対応不足
   * 補完されない致命的なバグあり
   * GiftedChatのonInputTextChanged魔改造する必要あり
   * 面倒だな
+  * 0.53にしたら直った
 
 * InputToolbar、Composerあたりの問題かもしれん
+* youtube対応したい
 
 * 調整例
   * https://gist.github.com/dogecrypto/2353acc2a5bc08b18f9db0ec4ffa6836
