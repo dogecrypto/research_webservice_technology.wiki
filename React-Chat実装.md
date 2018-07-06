@@ -20,6 +20,10 @@
 * Back to react-native@0.53 fix this, looking forward the official release.
 * 0.53に戻すのもありかな。。。
 
+```
+react-native init --version="0.53.0" MyNewApp
+```
+
 ## GiftedChat
 
 * Send componentでのalwaysShowSend対応
