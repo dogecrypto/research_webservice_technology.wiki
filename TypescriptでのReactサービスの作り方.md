@@ -34,6 +34,8 @@ boilerplate使うとよさげ？
   * React, Redux設定めんどいな
   * ただのサンプルとみたほうがよさそう
 
+* https://github.com/topics/electron?l=typescript
+
 ### WebアプリとElectronアプリの両方対応
 
 * MyCryptoとかのpackage.jsonみるに独自で頑張って対応してるっぽいな
