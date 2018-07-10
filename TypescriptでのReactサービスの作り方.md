@@ -20,6 +20,7 @@ create-react-app my-app --scripts-version=react-scripts-ts
 * https://github.com/rokoroku/react-redux-typescript-boilerplate
   * これはどうか？
   * redux, router対応。 400 star over
+  * TODOMVC
 
 ### node libraryの利用方法
 
