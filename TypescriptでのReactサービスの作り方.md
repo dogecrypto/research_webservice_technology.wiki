@@ -76,6 +76,8 @@ electron, web, react-native, hybridあたりで調べるかな
 * https://github.com/jiahaog/nativefier
   * nativefier使えば良くない？という発想
 
+* MyCryptoが一番良さそうだけどめんどう、calculatorのがいいかな？
+
 ## React-native対応方法
 
 * https://github.com/vitalybe/ReactNativeUniversal
