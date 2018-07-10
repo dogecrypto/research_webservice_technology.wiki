@@ -22,6 +22,8 @@ create-react-app my-app --scripts-version=react-scripts-ts
   * redux, router対応。 400 star over
   * TODOMVC
 
+* https://github.com/piotrwitek/react-redux-typescript-guide
+
 ### node libraryの利用方法
 
 definitelytypedを利用するとよい
