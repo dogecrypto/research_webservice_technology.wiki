@@ -34,6 +34,8 @@ boilerplate使うとよさげ？
   * React, Redux設定めんどいな
   * ただのサンプルとみたほうがよさそう
 
+### WebアプリとElectronアプリの両方対応
+
 ## React-native対応方法
 
 
