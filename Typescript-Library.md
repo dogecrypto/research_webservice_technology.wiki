@@ -4,10 +4,10 @@ typescript, electron, react, react-nativeあたりのトピックから言語フ
 
 electronはあまりないかな、react, react-nativeは？
 
-https://github.com/topics/react?l=typescript
-https://github.com/topics/react-native?l=typescript
-https://github.com/topics/typescript?l=typescript
-https://github.com/topics/electron?l=typescript
+* https://github.com/topics/react?l=typescript
+* https://github.com/topics/react-native?l=typescript
+* https://github.com/topics/typescript?l=typescript
+* https://github.com/topics/electron?l=typescript
 
 ## React
 
@@ -21,6 +21,7 @@ https://github.com/topics/electron?l=typescript
 
 * https://github.com/piotrwitek/react-redux-typescript-guide
   * ガイド集
+  * これ参考にして実装するとよい
 
 ## Project
 
