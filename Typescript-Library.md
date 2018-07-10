@@ -17,6 +17,8 @@ https://github.com/topics/electron?l=typescript
 
 * https://github.com/pedronauck/docz
 
+* https://github.com/OfficeDev/office-ui-fabric-react
+
 ## Project
 
 * https://github.com/surveyjs/surveyjs
