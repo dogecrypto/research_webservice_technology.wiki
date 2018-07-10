@@ -40,9 +40,10 @@ boilerplate使うとよさげ？
   * MyCryptoはMyEtherWallet 4ベース
   * サーバー立ち上げコマンドとかを作って対応
 
-* https://github.com/MyCryptoHQ/MyCrypto
-* https://github.com/MyCryptoHQ/MyCrypto/blob/develop/package.json
-* https://github.com/MyCryptoHQ/MyCrypto/commit/41b219a85334b14aca6b5c3e93efefac83d4b4ba#diff-b9cfc7f2cdf78a7f4b91a753d10865a2
+* MyCrypto
+  * https://github.com/MyCryptoHQ/MyCrypto
+  * https://github.com/MyCryptoHQ/MyCrypto/blob/develop/package.json
+  * https://github.com/MyCryptoHQ/MyCrypto/commit/41b219a85334b14aca6b5c3e93efefac83d4b4ba#diff-b9cfc7f2cdf78a7f4b91a753d10865a2
 
 ## React-native対応方法
 
