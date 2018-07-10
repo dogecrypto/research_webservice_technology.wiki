@@ -6,6 +6,14 @@ awesome react, typescript, electronあたりで調査するのもあり
 
 有力なプロジェクトの調査するのもいいね
 
+### 簡単な方法
+
+create-react-appで--scripts-versionを指定するとよい
+
+```
+create-react-app my-app --scripts-version=react-scripts-ts
+```
+
 ## Electron対応方法
 
 ## React-native対応方法
@@ -13,8 +21,11 @@ awesome react, typescript, electronあたりで調査するのもあり
 
 ## 記事
 
+* https://github.com/sindresorhus/awesome-electron
+
 * https://electronjs.org/blog/typescript
-*
+
+* https://github.com/dzharii/awesome-typescript
 
 ## 参考プロジェクト
 
@@ -29,3 +40,5 @@ awesome react, typescript, electronあたりで調査するのもあり
 * https://github.com/electron/electron-quick-start-typescript
 
 * https://github.com/iRath96/electron-react-typescript-boilerplate
+
+* https://github.com/Microsoft/TypeScript-React-Starter
