@@ -11,3 +11,6 @@
 
 * https://github.com/MyCryptoHQ/MyCrypto
   * typescript + electron
+
+* https://github.com/bitpay/copay
+  * typescript
