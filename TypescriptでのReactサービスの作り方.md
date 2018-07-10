@@ -36,6 +36,14 @@ boilerplate使うとよさげ？
 
 ### WebアプリとElectronアプリの両方対応
 
+* MyCryptoとかのpackage.jsonみるに独自で頑張って対応してるっぽいな
+  * MyCryptoはMyEtherWallet 4ベース
+  * サーバー立ち上げコマンドとかを作って対応
+
+* https://github.com/MyCryptoHQ/MyCrypto
+* https://github.com/MyCryptoHQ/MyCrypto/blob/develop/package.json
+* https://github.com/MyCryptoHQ/MyCrypto/commit/41b219a85334b14aca6b5c3e93efefac83d4b4ba#diff-b9cfc7f2cdf78a7f4b91a753d10865a2
+
 ## React-native対応方法
 
 
@@ -50,6 +58,11 @@ boilerplate使うとよさげ？
 * https://electronjs.org/blog/typescript
 
 * https://blog.scottlogic.com/2017/06/06/typescript-electron-webpack.html
+
+* https://slack.engineering/building-hybrid-applications-with-electron-dc67686de5fb
+  * slackの解説
+  * libraryの紹介もしている
+
 
 ## 参考プロジェクト
 
