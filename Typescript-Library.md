@@ -26,6 +26,9 @@ electronはあまりないかな、react, react-nativeは？
   * https://piotrwitek.github.io/react-redux-typescript-guide/
   * https://react-styleguidist.js.org/
 
+* https://github.com/piotrwitek/typesafe-actions
+  * https://github.com/piotrwitek/typesafe-actions#behold-the-mighty-tutorial
+
 ## Project
 
 * https://github.com/surveyjs/surveyjs
