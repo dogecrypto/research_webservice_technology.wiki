@@ -22,6 +22,7 @@ electronはあまりないかな、react, react-nativeは？
 * https://github.com/piotrwitek/react-redux-typescript-guide
   * ガイド集
   * これ参考にして実装するとよい
+  * 一通りよんで使えるようにしておく
   * https://piotrwitek.github.io/react-redux-typescript-guide/
 
 ## Project
