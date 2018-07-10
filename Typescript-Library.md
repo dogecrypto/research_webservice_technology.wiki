@@ -2,6 +2,13 @@
 
 typescript, electron, react, react-nativeあたりのトピックから言語フィルターして調査
 
+electronはあまりないかな、react, react-nativeは？
+
+https://github.com/topics/react?l=typescript
+https://github.com/topics/react-native?l=typescript
+https://github.com/topics/typescript?l=typescript
+https://github.com/topics/electron?l=typescript
+
 ## React
 
 * https://github.com/zzarcon/react-circle
@@ -15,6 +22,9 @@ typescript, electron, react, react-nativeあたりのトピックから言語フ
 * https://github.com/MyCryptoHQ/MyCrypto
 
 * https://github.com/andrerpena/react-mde
+
+* https://github.com/frankhale/toby
+  * electron
 
 ## tool
 
