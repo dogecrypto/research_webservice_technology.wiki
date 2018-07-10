@@ -24,6 +24,10 @@ definitelytypedを利用するとよい
 
 ## Electron対応方法
 
+React, Reduxも対応してるとなお良い
+
+boilerplate使うとよさげ？
+
 ## React-native対応方法
 
 
@@ -36,6 +40,8 @@ definitelytypedを利用するとよい
 * https://github.com/enaqx/awesome-react
 
 * https://electronjs.org/blog/typescript
+
+* https://blog.scottlogic.com/2017/06/06/typescript-electron-webpack.html
 
 ## 参考プロジェクト
 
