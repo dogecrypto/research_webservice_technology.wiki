@@ -31,6 +31,8 @@ create-react-app my-app --scripts-version=react-scripts-ts
 
 * https://github.com/dzharii/awesome-typescript
 
+* https://github.com/enaqx/awesome-react
+
 ## 参考プロジェクト
 
 * https://github.com/MyCryptoHQ/MyCrypto
