@@ -45,6 +45,7 @@ electron, web, react-native, hybridあたりで調べるかな
   * サーバー立ち上げコマンドとかを作って対応
   * webpack_configと関連ライブラリインストールしてスクリプトつくるとよさそう
   * create-react-app連携
+  * libraryも都度連携必要
 
 * 独自でテンプレート作ったりして対応しなければ
 
