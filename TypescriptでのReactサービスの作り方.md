@@ -53,10 +53,11 @@ boilerplate使うとよさげ？
 * https://webpack.electron.build/
   * ちとちがうな
 
-* https://slack.engineering/interops-labyrinth-sharing-code-between-web-electron-apps-f9474d62eccc
+* テンプレート意外とないね
 
 ## React-native対応方法
 
+* 下のcalculator参考
 
 ## 記事
 
@@ -75,13 +76,18 @@ boilerplate使うとよさげ？
   * libraryの紹介もしている
 
 * https://slack.engineering/interops-labyrinth-sharing-code-between-web-electron-apps-f9474d62eccc
+  * コード共有
 
 * https://medium.com/@benoitvallon/a-mobile-desktop-and-website-app-with-the-same-code-dc84ef7677ee
   * electron, rn, web, same code
   * https://github.com/benoitvallon/react-native-nw-react-calculator
+  * https://github.com/benoitvallon/react-native-nw-react-calculator/blob/master/package.json
   * これ参考にするか？ 4000スター超
   * react-native 対応してるのがよい
+  * gh-pagesも対応している
   * 今度これで試してみるかな
+
+* https://electronjs.org/docs/tutorial/application-architecture
 
 ## 参考プロジェクト
 
