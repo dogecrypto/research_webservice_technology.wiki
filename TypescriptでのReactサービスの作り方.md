@@ -18,6 +18,10 @@ create-react-app my-app --scripts-version=react-scripts-ts
 
 ### node libraryの利用方法
 
+definitelytypedを利用するとよい
+
+* http://definitelytyped.org/
+
 ## Electron対応方法
 
 ## React-native対応方法
