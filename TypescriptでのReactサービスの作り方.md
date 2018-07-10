@@ -14,6 +14,10 @@ create-react-appで--scripts-versionを指定するとよい
 create-react-app my-app --scripts-version=react-scripts-ts
 ```
 
+* https://github.com/Microsoft/TypeScript-React-Starter
+
+### node libraryの利用方法
+
 ## Electron対応方法
 
 ## React-native対応方法
