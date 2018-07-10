@@ -27,11 +27,11 @@ create-react-app my-app --scripts-version=react-scripts-ts
 
 * https://github.com/sindresorhus/awesome-electron
 
-* https://electronjs.org/blog/typescript
-
 * https://github.com/dzharii/awesome-typescript
 
 * https://github.com/enaqx/awesome-react
+
+* https://electronjs.org/blog/typescript
 
 ## 参考プロジェクト
 
