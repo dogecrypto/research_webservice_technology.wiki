@@ -28,6 +28,11 @@ React, Reduxも対応してるとなお良い
 
 boilerplate使うとよさげ？
 
+* https://github.com/electron/electron-quick-start-typescript
+  * 公式のboilerplateがあった
+  * これベースでいい？
+  * React, Redux設定めんどいな
+
 ## React-native対応方法
 
 
