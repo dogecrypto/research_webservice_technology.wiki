@@ -111,6 +111,8 @@ electron, web, react-native, hybridあたりで調べるかな
 
 * https://github.com/Automattic/wp-desktop
 
+* https://github.com/trufflesuite/ganache
+
 ## template
 
 * https://github.com/electron/electron-quick-start-typescript
