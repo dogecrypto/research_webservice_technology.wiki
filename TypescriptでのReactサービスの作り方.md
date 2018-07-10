@@ -55,9 +55,15 @@ boilerplate使うとよさげ？
 
 * テンプレート意外とないね
 
+* https://github.com/topics/electron から調査
+
 ## React-native対応方法
 
-* 下のcalculator参考
+* https://github.com/vitalybe/ReactNativeUniversal
+  * 多少参考になりそう
+
+* 下のcalculatorのが良さそう
+  * 今度試すか改造する
 
 ## 記事
 
@@ -89,6 +95,8 @@ boilerplate使うとよさげ？
 
 * https://electronjs.org/docs/tutorial/application-architecture
 
+* https://hackernoon.com/electron-the-bad-parts-2b710c491547
+
 ## 参考プロジェクト
 
 * https://github.com/MyCryptoHQ/MyCrypto
@@ -96,6 +104,10 @@ boilerplate使うとよさげ？
 
 * https://github.com/bitpay/copay
   * typescript + Cordova
+
+* https://github.com/Automattic/wp-calypso
+
+* https://github.com/Automattic/wp-desktop
 
 ## template
 
