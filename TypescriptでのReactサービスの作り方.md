@@ -78,6 +78,8 @@ electron, web, react-native, hybridあたりで調べるかな
 
 * MyCryptoが一番良さそうだけどめんどう、calculatorのがいいかな？
 
+* MyCrypto
+  * electron関連のコードは分離、それ以外は共通といった構成
 ## React-native対応方法
 
 * https://github.com/vitalybe/ReactNativeUniversal
