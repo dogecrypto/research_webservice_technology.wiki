@@ -52,6 +52,8 @@ electron, web, react-native, hybridあたりで調べるかな
   * https://github.com/MyCryptoHQ/MyCrypto/blob/develop/package.json
   * https://github.com/MyCryptoHQ/MyCrypto/commit/41b219a85334b14aca6b5c3e93efefac83d4b4ba#diff-b9cfc7f2cdf78a7f4b91a753d10865a2
 
+* Mewはあまり役にたたない
+
 * https://github.com/electron-userland/electron-webpack
 * https://webpack.electron.build/
   * ちとちがうな
