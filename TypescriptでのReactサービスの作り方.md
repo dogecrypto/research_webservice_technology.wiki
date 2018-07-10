@@ -49,6 +49,12 @@ boilerplate使うとよさげ？
   * https://github.com/MyCryptoHQ/MyCrypto/blob/develop/package.json
   * https://github.com/MyCryptoHQ/MyCrypto/commit/41b219a85334b14aca6b5c3e93efefac83d4b4ba#diff-b9cfc7f2cdf78a7f4b91a753d10865a2
 
+* https://github.com/electron-userland/electron-webpack
+* https://webpack.electron.build/
+  * ちとちがうな
+
+* https://slack.engineering/interops-labyrinth-sharing-code-between-web-electron-apps-f9474d62eccc
+
 ## React-native対応方法
 
 
@@ -68,6 +74,14 @@ boilerplate使うとよさげ？
   * slackの解説
   * libraryの紹介もしている
 
+* https://slack.engineering/interops-labyrinth-sharing-code-between-web-electron-apps-f9474d62eccc
+
+* https://medium.com/@benoitvallon/a-mobile-desktop-and-website-app-with-the-same-code-dc84ef7677ee
+  * electron, rn, web, same code
+  * https://github.com/benoitvallon/react-native-nw-react-calculator
+  * これ参考にするか？ 4000スター超
+  * react-native 対応してるのがよい
+  * 今度これで試してみるかな
 
 ## 参考プロジェクト
 
