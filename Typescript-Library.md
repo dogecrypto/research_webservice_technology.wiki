@@ -15,6 +15,8 @@ https://github.com/topics/electron?l=typescript
 
 * https://github.com/bcherny/undux
 
+* https://github.com/pedronauck/docz
+
 ## Project
 
 * https://github.com/surveyjs/surveyjs
