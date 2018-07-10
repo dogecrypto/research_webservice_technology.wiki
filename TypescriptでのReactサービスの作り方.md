@@ -32,6 +32,7 @@ boilerplate使うとよさげ？
   * 公式のboilerplateがあった
   * これベースでいい？
   * React, Redux設定めんどいな
+  * ただのサンプルとみたほうがよさそう
 
 ## React-native対応方法
 
