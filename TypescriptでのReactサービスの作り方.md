@@ -99,6 +99,8 @@ electron, web, react-native, hybridあたりで調べるかな
 
 * https://hackernoon.com/electron-the-bad-parts-2b710c491547
 
+* https://brainhub.eu/blog/7-famous-desktop-apps-using-electron/
+
 ## 参考プロジェクト
 
 * https://github.com/MyCryptoHQ/MyCrypto
