@@ -1,5 +1,7 @@
 ## 方法
 
+最近はtypescript利用してるケースが多いので調査
+
 ## Electron対応方法
 
 ## React-native対応方法
