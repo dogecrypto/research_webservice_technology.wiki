@@ -43,6 +43,7 @@ electron, web, react-native, hybridあたりで調べるかな
 * MyCryptoとかのpackage.jsonみるに独自で頑張って対応してるっぽいな
   * MyCryptoはMyEtherWallet 4ベース
   * サーバー立ち上げコマンドとかを作って対応
+  * webpack_configと関連ライブラリインストールしてスクリプトつくるとよさそう
 
 * 独自でテンプレート作ったりして対応しなければ
 
