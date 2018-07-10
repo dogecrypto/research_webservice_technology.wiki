@@ -34,6 +34,9 @@ boilerplate使うとよさげ？
   * React, Redux設定めんどいな
   * ただのサンプルとみたほうがよさそう
 
+* https://github.com/Microsoft/TypeScript-React-Starter
+  * Reactだけの場合、これでOK
+
 * https://github.com/topics/electron?l=typescript
 
 ### WebアプリとElectronアプリの両方対応
