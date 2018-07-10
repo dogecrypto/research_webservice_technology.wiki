@@ -23,6 +23,7 @@ create-react-app my-app --scripts-version=react-scripts-ts
   * TODOMVC
 
 * https://github.com/piotrwitek/react-redux-typescript-guide
+  * よんどくとよい
 
 ### node libraryの利用方法
 
