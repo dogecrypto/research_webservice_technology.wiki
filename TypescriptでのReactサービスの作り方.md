@@ -40,6 +40,8 @@ boilerplate使うとよさげ？
   * MyCryptoはMyEtherWallet 4ベース
   * サーバー立ち上げコマンドとかを作って対応
 
+* 独自でテンプレート作ったりして対応しなければ
+
 * MyCrypto
   * https://github.com/MyCryptoHQ/MyCrypto
   * https://github.com/MyCryptoHQ/MyCrypto/blob/develop/package.json
