@@ -15,6 +15,10 @@ create-react-app my-app --scripts-version=react-scripts-ts
 ```
 
 * https://github.com/Microsoft/TypeScript-React-Starter
+  * ただ、最小限度なので他のセットアップがだるい
+
+* https://github.com/rokoroku/react-redux-typescript-boilerplate
+  * これはどうか？
 
 ### node libraryの利用方法
 
