@@ -1,3 +1,7 @@
+## 調査方法
+
+typescript, electron, react, react-nativeあたりのトピックから言語フィルターして調査
+
 ## React
 
 * https://github.com/zzarcon/react-circle
