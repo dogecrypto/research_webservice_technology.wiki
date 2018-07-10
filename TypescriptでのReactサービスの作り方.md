@@ -38,6 +38,8 @@ boilerplate使うとよさげ？
 
 ### WebアプリとElectronアプリの両方対応
 
+electron, web, react-native, hybridあたりで調べるかな
+
 * MyCryptoとかのpackage.jsonみるに独自で頑張って対応してるっぽいな
   * MyCryptoはMyEtherWallet 4ベース
   * サーバー立ち上げコマンドとかを作って対応
