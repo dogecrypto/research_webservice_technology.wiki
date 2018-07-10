@@ -4,6 +4,8 @@
 
 awesome react, typescript, electronあたりで調査するのもあり
 
+有力なプロジェクトの調査するのもいいね
+
 ## Electron対応方法
 
 ## React-native対応方法
