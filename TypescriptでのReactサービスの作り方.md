@@ -36,6 +36,8 @@ boilerplate使うとよさげ？
 
 * https://github.com/Microsoft/TypeScript-React-Starter
   * Reactだけの場合、これでOK
+  * Reduxの使い方の説明とかもあってよし
+  * てかデフォでRedux入ってるねこれ、React-Routerは別のアプリ参考にする？
 
 * https://github.com/topics/electron?l=typescript
 
