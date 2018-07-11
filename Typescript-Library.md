@@ -36,7 +36,6 @@ topicいれないほうがいいかもね、でてこないのもあるし
 
 * https://github.com/Lemoncode/react-typescript-samples
 
-*
 ## Project
 
 ecommerce, crm, cms, shop, marketplaceとかで調査したほうがいいかもしれない、ts, js
@@ -68,6 +67,10 @@ ecommerce, crm, cms, shop, marketplaceとかで調査したほうがいいかも
   * pusher利用
   * 普通に便利だなこれ
   * async, Promiseあたりの活用例、APIの作成例としても有効
+
+* https://github.com/cronoh/nanovault
+
+* https://github.com/AugurProject/augur-core
 
 ## tool
 
