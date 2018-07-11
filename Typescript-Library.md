@@ -97,6 +97,7 @@ ecommerce, crm, cms, shop, marketplaceとかで調査したほうがいいかも
   * すごくよさげ！！！
   * https://nestjs.com/
   * 試してみるか
+  * 動かん、angular
 
 * https://github.com/nestjs/nest
   * 人気あるっぽい
