@@ -64,6 +64,7 @@ ecommerce, crm, cms, shop, marketplaceとかで調査したほうがいいかも
 
 * https://github.com/TrustWallet/trust-ray
   * trust wallet api
+  * pusher利用
 
 ## tool
 
