@@ -72,6 +72,8 @@ ecommerce, crm, cms, shop, marketplaceとかで調査したほうがいいかも
 
 * https://github.com/AugurProject/augur-core
 
+* https://github.com/Neufund/TypeChain
+
 ## tool
 
 * https://github.com/aerian-studios/ignite-typescript-boilerplate
