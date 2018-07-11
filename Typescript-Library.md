@@ -33,7 +33,7 @@ topicいれないほうがいいかもね、でてこないのもあるし
 
 ## Project
 
-ecommerce, crm, cms, shopとかで調査したほうがいいかもしれない、ts, js
+ecommerce, crm, cms, shop, marketplaceとかで調査したほうがいいかもしれない、ts, js
 
 * https://github.com/surveyjs/surveyjs
 
@@ -52,6 +52,7 @@ ecommerce, crm, cms, shopとかで調査したほうがいいかもしれない�
   * typescript
 
 * https://www.reactioncommerce.com/index#
+  * reacct, js
 
 ## tool
 
