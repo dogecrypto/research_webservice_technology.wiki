@@ -85,6 +85,7 @@ ecommerce, crm, cms, shop, marketplaceとかで調査したほうがいいかも
   * https://github.com/ArkEcosystem
   * https://github.com/ArkEcosystem/desktop-wallet
   * https://github.com/ArkEcosystem/ark-node
+  * cordova
 
 ## tool
 
