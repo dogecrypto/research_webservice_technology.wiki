@@ -40,6 +40,13 @@ electronはあまりないかな、react, react-nativeは？
 * https://github.com/frankhale/toby
   * electron
 
+* https://github.com/Qolzam/react-social-network
+  * sns
+
+* https://github.com/infinitered/ChainReactApp2018
+  * react-native
+  * typescript
+
 ## tool
 
 * https://github.com/aerian-studios/ignite-typescript-boilerplate
