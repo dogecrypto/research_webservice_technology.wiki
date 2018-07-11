@@ -33,7 +33,7 @@ topicいれないほうがいいかもね、でてこないのもあるし
 
 ## Project
 
-ecommerce, crm, cmsとかで調査したほうがいいかもしれない、ts, js
+ecommerce, crm, cms, shopとかで調査したほうがいいかもしれない、ts, js
 
 * https://github.com/surveyjs/surveyjs
 
