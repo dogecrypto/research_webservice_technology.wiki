@@ -61,6 +61,10 @@ ecommerce, crm, cms, shop, marketplaceとかで調査したほうがいいかも
 
 * https://github.com/Microsoft/TypeScript-React-Conversion-Guide
 
+
+* https://github.com/TrustWallet/trust-ray
+  * trust wallet api
+
 ## tool
 
 * https://github.com/aerian-studios/ignite-typescript-boilerplate
