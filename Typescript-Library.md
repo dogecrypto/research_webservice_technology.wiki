@@ -1,6 +1,7 @@
 ## 調査方法
 
 typescript, electron, react, react-nativeあたりのトピックから言語フィルターして調査
+仮想通貨関連でもいいか
 
 electronはあまりないかな、react, react-nativeは？
 
