@@ -74,6 +74,18 @@ ecommerce, crm, cms, shop, marketplaceとかで調査したほうがいいかも
 
 * https://github.com/Neufund/TypeChain
 
+* https://github.com/secret-tech
+  * wallet関連のプロジェクト、wallet, apiとか色々ある
+
+
+* https://github.com/ArkEcosystem/mobile-wallet.git
+  * typescript wallet
+  * cordava
+  * 便利かも
+  * https://github.com/ArkEcosystem
+  * https://github.com/ArkEcosystem/desktop-wallet
+  * https://github.com/ArkEcosystem/ark-node
+
 ## tool
 
 * https://github.com/aerian-studios/ignite-typescript-boilerplate
