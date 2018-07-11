@@ -13,6 +13,8 @@ topicいれないほうがいいかもね、でてこないのもあるし
 
 ## React
 
+* https://github.com/jaredpalmer/formik
+
 * https://github.com/zzarcon/react-circle
 
 * https://github.com/bcherny/undux
@@ -31,6 +33,9 @@ topicいれないほうがいいかもね、でてこないのもあるし
 * https://github.com/piotrwitek/typesafe-actions
   * https://github.com/piotrwitek/typesafe-actions#behold-the-mighty-tutorial
 
+* https://github.com/Lemoncode/react-typescript-samples
+
+*
 ## Project
 
 ecommerce, crm, cms, shop, marketplaceとかで調査したほうがいいかもしれない、ts, js
@@ -53,6 +58,8 @@ ecommerce, crm, cms, shop, marketplaceとかで調査したほうがいいかも
 
 * https://www.reactioncommerce.com/index#
   * reacct, js
+
+* https://github.com/Microsoft/TypeScript-React-Conversion-Guide
 
 ## tool
 
