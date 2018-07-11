@@ -91,6 +91,16 @@ ecommerce, crm, cms, shop, marketplaceとかで調査したほうがいいかも
 
 * https://github.com/255kb/mockoon
   * mock app electron typescript
+
+* https://github.com/jestersimpps/cryptotrader
+  * tradingview
+  * すごくよさげ！！！
+  * https://nestjs.com/
+  * 試してみるか
+
+* https://github.com/nestjs/nest
+  * 人気あるっぽい
+
 ## blockchain
 
 * https://github.com/poetapp/node
