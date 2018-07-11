@@ -4,6 +4,7 @@ typescript, electron, react, react-nativeあたりのトピックから言語フ
 仮想通貨関連でもいいか
 
 electronはあまりないかな、react, react-nativeは？
+blockchain, wallet, ethereum, apiあたりでもよい
 
 * https://github.com/topics/react?l=typescript
 * https://github.com/topics/react-native?l=typescript
