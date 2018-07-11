@@ -9,6 +9,8 @@ electronはあまりないかな、react, react-nativeは？
 * https://github.com/topics/typescript?l=typescript
 * https://github.com/topics/electron?l=typescript
 
+topicいれないほうがいいかもね、でてこないのもあるし
+
 ## React
 
 * https://github.com/zzarcon/react-circle
