@@ -67,6 +67,7 @@ ecommerce, crm, cms, shop, marketplaceとかで調査したほうがいいかも
   * trust wallet api
   * pusher利用
   * 普通に便利だなこれ
+  * async, Promiseあたりの活用例、APIの作成例としても有効
 
 ## tool
 
