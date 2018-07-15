@@ -41,6 +41,9 @@ React + Reduxでアプリ作る際の有用な手法まとめ
 
 - https://github.com/markerikson/redux-ecosystem-links
 
+- https://github.com/markerikson/redux-ecosystem-links/blob/master/apps-and-examples.md
+  - real world app example
+
 ## 作業の流れ
 
 - "feature first, function second" approach to organization.
