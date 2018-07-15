@@ -6,6 +6,11 @@ React + Reduxでアプリ作る際の有用な手法まとめ
 - awesomeは無駄な情報が多い
 - githubのプロジェクト順番調査は時間がかかりすぎる
 - 基本はIgniteあたりからリンクをたどるとよい
+- reddit, hackernews, mediumあたりから調査するのもあり
+
+
+- https://hn.algolia.com/?query=redux&sort=byPopularity&prefix&page=0&dateRange=pastYear&type=all
+- https://hn.algolia.com/?query=react-native&sort=byPopularity&prefix=false&page=0&dateRange=pastYear&type=all
 
 ### 有用なリンク
 
@@ -14,7 +19,14 @@ React + Reduxでアプリ作る際の有用な手法まとめ
   - react, react-nativeの有用情報発信
   - https://shift.infinite.red/?
 - https://alligator.io/react/index-js-public-interfaces/
-  - reactのフォルダ構成
+  - reactのフォルダ構成、それ以外も有益情報多い
+  - https://alligator.io/react
+  - https://alligator.io/react/create-i18n-module/
+  - https://alligator.io/react/react-router-ssr/
+  - https://alligator.io/react/react-redux/
+  - https://alligator.io/react/fancy-forms-reactstrap/
+  - https://alligator.io/react/unstated/
+
 - https://jaysoo.ca/2016/02/28/organizing-redux-application/
   - redux開発する際には絶対読んどくべき
 - https://medium.com/@alexmngn/how-to-better-organize-your-react-applications-2fd3ea1920f1
@@ -24,6 +36,8 @@ React + Reduxでアプリ作る際の有用な手法まとめ
   - typescriptでreact, redux作業する際には必須資料
 
 - https://blog.novanet.no/easy-typescript-with-react-native/
+
+- https://medium.com/airbnb-engineering/react-native-at-airbnb-f95aa460be1c
 
 ## 作業の流れ
 
@@ -45,6 +59,11 @@ React + Reduxでアプリ作る際の有用な手法まとめ
   - https://github.com/erikras/ducks-modular-redux
 - reselect
   - https://github.com/reduxjs/reselect
+
+- redux-beacon
+  - https://alligator.io/react/redux-beacon/
+  - google analytics
+
 
 ## 有用プロジェクト
 
