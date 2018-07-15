@@ -40,9 +40,9 @@ React + Reduxでアプリ作る際の有用な手法まとめ
 - https://medium.com/airbnb-engineering/react-native-at-airbnb-f95aa460be1c
 
 - https://github.com/markerikson/redux-ecosystem-links
-
-- https://github.com/markerikson/redux-ecosystem-links/blob/master/apps-and-examples.md
-  - real world app example
+  - reduxの重要開発資料
+  - https://github.com/markerikson/redux-ecosystem-links/blob/master/apps-and-examples.md
+    - real world app example
 
 ## 作業の流れ
 
