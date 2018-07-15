@@ -2,7 +2,7 @@
 
 React + Reduxでアプリ作る際の有用な手法まとめ
 
-- architecture, folder structure, best practice, organization, project structure, tips, principle, efficient, modernなど調査してまとめる
+- architecture, folder structure, best practice, organization, project structure, tips, principle, efficient, modern, realworldなど調査してまとめる
 - awesomeは無駄な情報が多い
 - githubのプロジェクト順番調査は時間がかかりすぎる
 - 基本はIgniteあたりからリンクをたどるとよい
