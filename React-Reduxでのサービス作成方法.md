@@ -51,6 +51,13 @@ React + Reduxでアプリ作る際の有用な手法まとめ
 
 ### React
 
+https://github.com/topics/react-native
+
+### React-Native
+
+
+https://github.com/topics/react
+
 ### Redux
 
 - Saga
@@ -64,6 +71,13 @@ React + Reduxでアプリ作る際の有用な手法まとめ
   - https://alligator.io/react/redux-beacon/
   - google analytics
 
+- https://github.com/topics/redux
+
+### TypeScript
+
+- https://github.com/palantir/tslint-react
+
+https://github.com/topics/typescript
 
 ## 有用プロジェクト
 
