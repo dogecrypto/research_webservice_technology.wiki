@@ -76,7 +76,6 @@ https://github.com/topics/react
 
 - https://github.com/markerikson/redux-ecosystem-links
 - https://github.com/xgrommx/awesome-redux
-- 
 
 - https://github.com/topics/redux
 
