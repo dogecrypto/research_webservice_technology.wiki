@@ -4,3 +4,5 @@
 
 ## メインのリンク
 
+
+- [React Reduxでのサービス作成方法](https://github.com/dogecrypto/research_webservice_technology/wiki/React-Redux%E3%81%A7%E3%81%AE%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E4%BD%9C%E6%88%90%E6%96%B9%E6%B3%95)
