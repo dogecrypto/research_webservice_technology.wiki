@@ -2,7 +2,7 @@
 
 React + Reduxでアプリ作る際の有用な手法まとめ
 
-- architecture, folder structure, best practice, organizationなど調査してまとめる
+- architecture, folder structure, best practice, organization, project structure, tipsなど調査してまとめる
 - awesomeは無駄な情報が多い
 - githubのプロジェクト順番調査は時間がかかりすぎる
 - 基本はIgniteあたりからリンクをたどるとよい
@@ -39,6 +39,8 @@ React + Reduxでアプリ作る際の有用な手法まとめ
 
 - https://medium.com/airbnb-engineering/react-native-at-airbnb-f95aa460be1c
 
+- https://github.com/markerikson/redux-ecosystem-links
+
 ## 作業の流れ
 
 - "feature first, function second" approach to organization.
@@ -70,6 +72,11 @@ https://github.com/topics/react
 - redux-beacon
   - https://alligator.io/react/redux-beacon/
   - google analytics
+
+
+- https://github.com/markerikson/redux-ecosystem-links
+- https://github.com/xgrommx/awesome-redux
+- 
 
 - https://github.com/topics/redux
 
