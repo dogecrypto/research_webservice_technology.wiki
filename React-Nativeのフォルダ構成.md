@@ -83,3 +83,6 @@ https://github.com/infinitered/ignite-ir-boilerplate-bowser
 
 - https://github.com/piotrwitek/typesafe-actions-todo-app.git
 - https://github.com/infinitered/ChainReactApp
+
+- https://github.com/piotrwitek/typesafe-actions
+  - 利用するライブラリ
