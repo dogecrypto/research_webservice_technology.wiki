@@ -8,9 +8,9 @@ React + Reduxでアプリ作る際の有用な手法まとめ
 - 基本はIgniteあたりからリンクをたどるとよい
 - reddit, hackernews, mediumあたりから調査するのもあり
 
-
-- https://hn.algolia.com/?query=redux&sort=byPopularity&prefix&page=0&dateRange=pastYear&type=all
-- https://hn.algolia.com/?query=react-native&sort=byPopularity&prefix=false&page=0&dateRange=pastYear&type=all
+- HN
+  - https://hn.algolia.com/?query=redux&sort=byPopularity&prefix&page=0&dateRange=pastYear&type=all
+  - https://hn.algolia.com/?query=react-native&sort=byPopularity&prefix=false&page=0&dateRange=pastYear&type=all
 
 ### 有用なリンク
 
