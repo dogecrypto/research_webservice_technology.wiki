@@ -1,0 +1,74 @@
+## 概要
+
+React-Nativeアプリのフォルダ構成に関する調査
+
+## 現状の構成
+
+ignite-ir-boilerplate-bowserの構成がよさそう
+
+```
+ignite-project
+├── src
+│   ├── app
+│   ├── i18n
+│   ├── lib
+│   ├── models
+│   ├── navigation
+│   ├── services
+│   ├── theme
+│   ├── views
+├── storybook
+│   ├── views
+│   ├── index.ts
+│   ├── storybook-registry.ts
+│   ├── storybook.ts
+├── test
+│   ├── __snapshots__
+│   ├── storyshots.test.ts.snap
+│   ├── mock-i18n.ts
+│   ├── mock-reactotron.ts
+│   ├── setup.ts
+│   ├── storyshots.test.ts
+├── README.md
+├── android
+│   ├── app
+│   ├── build.gradle
+│   ├── gradle
+│   ├── gradle.properties
+│   ├── gradlew
+│   ├── gradlew.bat
+│   ├── keystores
+│   └── settings.gradle
+├── ignite
+│   ├── ignite.json
+│   └── plugins
+├── index.js
+├── ios
+│   ├── IgniteProject
+│   ├── IgniteProject-tvOS
+│   ├── IgniteProject-tvOSTests
+│   ├── IgniteProject.xcodeproj
+│   └── IgniteProjectTests
+└── package.json
+```
+
+src
+├── app
+│── i18n
+├── lib
+├── models
+├── navigation
+├── services
+├── theme
+├── views
+```
+
+
+https://github.com/infinitered/ignite-ir-boilerplate-bowser
+
+## Link
+
+- https://github.com/infinitered/ChainReactApp2018
+- https://github.com/infinitered/ignite-ir-boilerplate-bowser
+- https://github.com/infinitered/ignite-ir-boilerplate-andross
+- https://github.com/aerian-studios/ignite-typescript-boilerplate
