@@ -72,5 +72,7 @@ https://github.com/infinitered/ignite-ir-boilerplate-bowser
 
 - https://github.com/infinitered/ChainReactApp2018
 - https://github.com/infinitered/ignite-ir-boilerplate-bowser
+  - mobx
 - https://github.com/infinitered/ignite-ir-boilerplate-andross
+  - https://github.com/infinitered/ignite-ir-boilerplate-andross/tree/master/boilerplate/App
 - https://github.com/aerian-studios/ignite-typescript-boilerplate
