@@ -78,3 +78,5 @@ https://github.com/infinitered/ignite-ir-boilerplate-bowser
 - https://github.com/aerian-studios/ignite-typescript-boilerplate
 
 - https://dev.to/resir014/redux-4--typescript-29-a-type-safe-approach-2lf4
+
+- https://github.com/piotrwitek/typesafe-actions-todo-app.git
