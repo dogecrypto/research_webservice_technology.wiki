@@ -66,6 +66,8 @@ src
 
 Redux周りの処理はmodels?、views?、別フォルダ？あたりは思案必要
 
+構造化されてるので便利だけど気軽なアプリ作るにはやや重い？
+
 https://github.com/infinitered/ignite-ir-boilerplate-bowser
 
 ## Link
@@ -80,3 +82,4 @@ https://github.com/infinitered/ignite-ir-boilerplate-bowser
 - https://dev.to/resir014/redux-4--typescript-29-a-type-safe-approach-2lf4
 
 - https://github.com/piotrwitek/typesafe-actions-todo-app.git
+- https://github.com/infinitered/ChainReactApp
