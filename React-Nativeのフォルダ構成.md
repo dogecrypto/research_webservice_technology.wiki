@@ -52,6 +52,7 @@ ignite-project
 └── package.json
 ```
 
+```
 src
 ├── app
 │── i18n
