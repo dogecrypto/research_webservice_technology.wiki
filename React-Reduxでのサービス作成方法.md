@@ -91,6 +91,8 @@ https://github.com/topics/react
 
 - https://github.com/palantir/tslint-react
 
+- https://github.com/piotrwitek/typesafe-actions-todo-app
+
 https://github.com/topics/typescript
 
 ## 有用プロジェクト
