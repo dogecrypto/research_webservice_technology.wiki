@@ -64,6 +64,7 @@ src
 ├── views
 ```
 
+Redux周りの処理はmodels?、views?、別フォルダ？あたりは思案必要
 
 https://github.com/infinitered/ignite-ir-boilerplate-bowser
 
